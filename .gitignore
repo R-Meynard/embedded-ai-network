@@ -1,0 +1,21 @@
+# Binaires compilés
+*.exe
+*.o
+*.so
+
+# Dossiers de build CMake
+build/
+cmake-install.cmake
+CMakeCache.txt
+CMakeFiles/
+
+# Profils Valgrind
+massif.out.*
+
+# Environnement Python
+venv_graph/
+__pycache__/
+*.pyc
+
+# Bibliothèques externes
+onnxruntime-linux-x64-*/
